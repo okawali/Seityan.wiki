@@ -18,4 +18,4 @@ class A {
 - other typings(for global usage, and just for declaration) create a file named `{NAME}.d.ts` and declare a namespace like `Seityan.{NAME}`
 
 ## test
-put test files into test directory
+put test files into `test` directory
