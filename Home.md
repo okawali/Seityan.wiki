@@ -1,2 +1,2 @@
 Welcome to the Seityan wiki!
-For contribute please have a look at [code format]()
+For contributing please have a look at [code format](https://github.com/Norgerman/Seityan/wiki/Code-Format)
