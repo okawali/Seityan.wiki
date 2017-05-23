@@ -1,5 +1,7 @@
 ## class
 ```typescript
+//DO NOT USE SHORT CUTS
+//such as: instance -> inst
 class A {
     private _fieldA; //private field should start with _
     public static readonly STATIC_FIELD_AAA = 1 //static fields all uppercase
