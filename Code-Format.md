@@ -1,6 +1,6 @@
 ## class
 ```typescript
-//DO NOT USE SHORT CUTS
+//DO NOT USE SHORTCUTS
 //such as: instance -> inst
 class A {
     private _fieldA; //private field should start with _
