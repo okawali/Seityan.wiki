@@ -8,7 +8,7 @@ class A {
     public fieldB; //first word lowercase, then upper case
     //put fields before methods
     public sayHello() {   //same as public fields
-        //It is better to put a pair of "{}" after for/if/when.... even if only one line.   
+        //It is better to put a pair of "{}" after for/if/when... even if there is only one line.   
         if (this._fieldA) {
              
         }
