@@ -16,3 +16,6 @@ class A {
 - for the typings for global, put it in to `lib.d.ts`
 - modules' typing, create a file named `{MODULE_NAME}.d.ts`
 - other typings(for global usage, and just for declaration) create a file named `{NAME}.d.ts` and declare a namespace like `Seityan.{NAME}`
+
+## test
+put test files into test directory
