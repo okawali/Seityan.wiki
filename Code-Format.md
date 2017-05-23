@@ -1,4 +1,4 @@
-## class
+## code format
 ```typescript
 //DO NOT USE SHORTCUTS
 //such as: instance -> inst
@@ -8,8 +8,13 @@ class A {
     public fieldB; //first word lowercase, then upper case
     //put fields before methods
     public sayHello() {   //same as public fields
+        //It is better to put a pair of "{}" after for/if/when.... even if only one line.   
+        if (this._fieldA) {
+             
+        }
     }
 }
+
 ```
 ## typings
 - put all custom typings(anything like `declare something`) into `typings` directory
