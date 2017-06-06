@@ -5,7 +5,7 @@
 class A {
     private _fieldA; //private field should start with _
     public static readonly STATIC_FIELD_AAA = 1 //static fields all uppercase
-    public fieldB; //first word lowercase, then upper case
+    public fieldB; //camel case
     //put fields before methods
     public sayHello() {   //same as public fields
         //It is better to put a pair of "{}" after for/if/when... even if there is only one line.   
